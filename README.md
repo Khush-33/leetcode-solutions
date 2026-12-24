@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Khush-33/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0279-perfect-squares](https://github.com/Khush-33/leetcode-solutions/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/Khush-33/leetcode-solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Khush-33/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/Khush-33/leetcode-solutions/tree/master/0368-largest-divisible-subset) |
 | [0507-perfect-number](https://github.com/Khush-33/leetcode-solutions/tree/master/0507-perfect-number) |
 | [1201-ugly-number-iii](https://github.com/Khush-33/leetcode-solutions/tree/master/1201-ugly-number-iii) |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Khush-33/leetcode-solutions/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Khush-33/leetcode-solutions/tree/master/0319-bulb-switcher) |
 ## Game Theory
 |  |
 | ------- |
